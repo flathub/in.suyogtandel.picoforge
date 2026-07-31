@@ -65,8 +65,8 @@
                 {
                     "type": "git",
                     "url": "https://github.com/librekeys/picoforge.git",
-                    "tag": "v0.8.0",
-                    "commit": "91a06f24c0701d349dae4e41349dbbaf54bb9bbb"
+                    "tag": "v0.9.0",
+                    "commit": "317c2bb15075b9c7f8204975e7320acc6473ae46"
                 },
                 "cargo-sources.json"
             ]
