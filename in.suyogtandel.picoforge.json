@@ -1,7 +1,7 @@
 {
     "id": "in.suyogtandel.picoforge",
     "runtime": "org.freedesktop.Platform",
-    "runtime-version": "25.08",
+    "runtime-version": "26.08",
     "sdk": "org.freedesktop.Sdk",
     "sdk-extensions": [
         "org.freedesktop.Sdk.Extension.rust-stable"
@@ -65,8 +65,8 @@
                 {
                     "type": "git",
                     "url": "https://github.com/librekeys/picoforge.git",
-                    "tag": "v0.9.0",
-                    "commit": "317c2bb15075b9c7f8204975e7320acc6473ae46"
+                    "tag": "v0.10.2",
+                    "commit": "f3d8909b531bb0d375382e984cff48810f5ab31f"
                 },
                 "cargo-sources.json"
             ]
